@@ -1,5 +1,9 @@
 # Douban Books Exporter
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Platform](https://img.shields.io/badge/Platform-macOS%20%2B%20Chrome-lightgrey)
+
 将豆瓣“读过”图书列表导出为 `xlsx`，并尽量完整保留书目信息。
 
 默认导出字段：
@@ -118,6 +122,15 @@ outputs/<user_id>/<user_id>_books_195.xlsx
 - 工作表名固定为 `Books`
 - `ISBN` 会按文本保存，打开 Excel 时不会变成科学计数法
 
+## 仓库文件说明
+
+- [douban_books_export.py](douban_books_export.py)：主程序
+- [requirements.txt](requirements.txt)：Python 依赖
+- [README.md](README.md)：项目说明
+- [CHANGELOG.md](CHANGELOG.md)：更新记录
+- [CONTRIBUTING.md](CONTRIBUTING.md)：贡献说明
+- [LICENSE](LICENSE)：开源许可证
+
 ## 常用命令
 
 导出自己的阅读记录：
@@ -197,6 +210,13 @@ python douban_books_export.py --user <你的user_id> --refresh
 
 - 确认 Chrome 中的豆瓣登录态仍然有效
 - 不要在短时间内高频重复抓取
+
+## 开发与贡献
+
+如果你想改进这个项目，可以先阅读：
+
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [CHANGELOG.md](CHANGELOG.md)
 
 ## License
 
