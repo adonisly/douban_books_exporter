@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+cache/
+outputs/
+archive/
+
+*.xlsx
+*.xls
+*.csv
+
+.playwright/
